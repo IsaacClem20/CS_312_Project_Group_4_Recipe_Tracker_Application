@@ -17,3 +17,12 @@ Thumbs.db
 
 # Editor settings
 .vscode/
+# Local testing files
+cookies.txt
+*-cookies.txt
+test-session.txt
+
+# Reports and recordings
+*.docx
+*.pdf
+*.mp4
